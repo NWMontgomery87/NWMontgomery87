@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hello world, I'm NWMontgomery87 🎧
 
-<!--
-**NWMontgomery87/NWMontgomery87** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Site reliability engineer who big on traveling
 
-Here are some ideas to get you started:
+I'm a site reliability engineer. Creating with code. Writing from Santiago, Chile.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Curious about
+
+- side projects
+- CLI design
+- open source
+
+## Off-screen
+
+- Loves electronics and guitar
+- Collecting hobbies faster than time
+
+## Things I build with
+
+- JavaScript, PHP, SQL, C & Linux, Ruby, Swift, Java
+
+## These days
+
+- 🧪 Exploring developer tooling
+- 📚 Learning Ruby and R
+- 🔨 Building a tiny web service
